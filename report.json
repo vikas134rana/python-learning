@@ -1,0 +1,24 @@
+{
+  "active_users": [
+    "Vikas",
+    "Priya"
+  ],
+  "sorted_scores": [
+    78,
+    88,
+    92,
+    95
+  ],
+  "discounts": {
+    "Vikas": "0%",
+    "Priya": "10%",
+    "Rahul": "N/A",
+    "Anita": "5%"
+  },
+  "emails": {
+    "Vikas": "vikas@example.com",
+    "Priya": "priya@example.com",
+    "Rahul": "N/A",
+    "Anita": "anita@example.com"
+  }
+}

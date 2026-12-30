@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store
+
+# Generated practice output files (uncomment if you don't want to commit them)
+# notes.txt
+# profile.json
+# report.json
